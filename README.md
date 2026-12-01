@@ -18,7 +18,7 @@
 - I am a Senior in High School **(17 :o)**
 - Co-owner of [Night Network](https://night-network.org), Intern at [Audible](https://www.audible.com/)
 - I can speak English and Italian
-- I want to go into Forensic Psychiatry
+- I want to major in Neuroscience + CS
 - I live in Cambridge, MA
 - ENFJ-T 2w3 so/sx
 
