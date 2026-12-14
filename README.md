@@ -74,22 +74,6 @@
 
 <h1></h1>
 
-### WakaTime Last 7 Days
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 24 October 2026 - To: 31 October 2026
-
-Total Time: 0 secs
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
-<h1></h1>
-
 <div align="center">
 	<a
 		href="https://github.com/ryo-ma/github-profile-trophy"
