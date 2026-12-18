@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Crllect's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 411, Total Commits  : 8373, Total PRs: 27, Total Issues: 17, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 411, Total Commits  : 8373, Total PRs: 27, Total Issues: 18, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.44581496746198;
+        stroke-dashoffset: 82.08834712466457;
       }
     }
   
@@ -207,7 +207,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >17</text>
+      >18</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -222,7 +222,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >15</text>
+      >16</text>
     </g>
   </g>
     </svg>
