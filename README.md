@@ -93,6 +93,7 @@
   <img src="./profile/top-langs.svg" height="150" alt="languages graph"  />
 </div>
 
+<h1></h1>
 
 <div align="center">
 	<div>
@@ -102,4 +103,3 @@
 		/>
 	</div>
 </div>
-<h3 align="center">Web Developer</h3>
